@@ -1031,11 +1031,71 @@ input, textarea, button {
     font-weight: 600;
     margin-bottom: 1.25rem;
 }
-
 .timeline-text {
     color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.7;
+}
+
+.timeline-meta {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.75rem;
+}
+
+.timeline-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-teal);
+    margin-bottom: 0;
+}
+
+.timeline-date svg {
+    width: 14px;
+    height: 14px;
+}
+
+.timeline-location {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.timeline-location svg {
+    width: 14px;
+    height: 14px;
+    color: var(--color-cyan);
+}
+
+.company-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+}
+
+.company-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.company-row .company-badge {
+    margin-bottom: 0;
+}
+
+.timeline-item:nth-child(5) .marker-dot {
+    background: var(--color-purple);
+    box-shadow: 0 0 10px var(--color-purple);
 }
 
 /* -------------------------------------------------------------
