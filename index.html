@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dashrath - Freelance Full Stack & Mobile Application Developer with 7+ years of experience. Specializing in React Native, Node.js, React, and building custom software solutions. View portfolio projects like BizPay, FitRanger, and SPD Renovation.">
+    <meta name="keywords" content="Dashrath, Full Stack Developer, Mobile Application Developer, React Native Developer, Freelancer Portfolio, Node.js, React Developer, Fintech Developer, BizPay, FitRanger, SPD Renovation">
+    <meta name="author" content="Dashrath">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dashrath | Senior Full Stack & Mobile Developer">
+    <meta property="og:description" content="7+ years of experience crafting high-performance, premium web and mobile experiences. Explore projects like BizPay, FitRanger, and SPD Renovation.">
+    <meta property="og:image" content="assets/images/bizpay.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Dashrath | Senior Full Stack & Mobile Developer">
+    <meta property="twitter:description" content="7+ years of experience crafting high-performance, premium web and mobile experiences. Explore projects like BizPay, FitRanger, and SPD Renovation.">
+
+    <title>Dashrath | Senior Full Stack & Mobile Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Ambient Background Lights -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                Dashrath<span>.</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active" id="link-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#timeline" class="nav-link" id="link-timeline">Experience</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn-primary btn-glass" id="cta-hire-nav">Hire Me</a>
+                <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge hero-badge">
+                        <i data-lucide="award" class="icon-sm"></i>
+                        <span>7+ Years of Engineering Experience</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Crafting High-Performance <br>
+                        <span class="text-gradient">Web & Mobile Apps</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        I bridge the gap between design and scalable code. Specializing in end-to-end full-stack architectures, high-performance React Native apps, and sleek, modern interfaces.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary" id="cta-view-work">
+                            <span>Explore Projects</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                        <a href="#contact" class="btn-secondary" id="cta-get-in-touch">
+                            <span>Get in Touch</span>
+                            <i data-lucide="message-square"></i>
+                        </a>
+                    </div>
+
+                    <!-- Tech Badges -->
+                    <div class="tech-marquee-container">
+                        <p class="marquee-title">Core Stack expertise</p>
+                        <div class="marquee-badges">
+                            <span class="tech-tag"><i data-lucide="smartphone"></i> React Native</span>
+                            <span class="tech-tag"><i data-lucide="codepen"></i> React.js</span>
+                            <span class="tech-tag"><i data-lucide="server"></i> Node.js</span>
+                            <span class="tech-tag"><i data-lucide="shield"></i> TypeScript</span>
+                            <span class="tech-tag"><i data-lucide="database"></i> PostgreSQL</span>
+                            <span class="tech-tag"><i data-lucide="cloud"></i> AWS / Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="developer-card-wrapper">
+                        <div class="developer-card">
+                            <div class="card-header">
+                                <div class="dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="card-title">dashrath.config.ts</span>
+                            </div>
+                            <div class="card-body">
+                                <pre><code><span class="token keyword">const</span> developer <span class="token operator">=</span> {
+  name: <span class="token string">"Dashrath"</span>,
+  title: <span class="token string">"Full Stack & Mobile Engineer"</span>,
+  experience: <span class="token number">7</span>, <span class="token comment">// years</span>
+  stack: [
+    <span class="token string">"React Native"</span>, <span class="token string">"React.js"</span>,
+    <span class="token string">"Node.js"</span>, <span class="token string">"TypeScript"</span>,
+    <span class="token string">"GraphQL"</span>, <span class="token string">"PostgreSQL"</span>
+  ],
+  passion: <span class="token string">"Building premium, fluid digital solutions"</span>,
+  availableForFreelance: <span class="token boolean">true</span>
+};
+
+<span class="token keyword">export default</span> developer;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Who is Dashrath?</h2>
+                    <p class="section-subtitle">Bridging the gap between front-end aesthetics and backend speed.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card-left">
+                        <div class="about-stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-num">7+</span>
+                                <span class="stat-label">Years of Experience</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">20+</span>
+                                <span class="stat-label">Web & Mobile Apps</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Client Satisfaction</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">4+</span>
+                                <span class="stat-label">Industries Mastered</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card-right">
+                        <h3 class="about-heading">I design systems that grow with your business.</h3>
+                        <p class="about-text">
+                            For over seven years, I have collaborated with startups and enterprises to shape and deploy scalable mobile apps and web platforms. My experience spans the entire software development lifecycle, from custom UI components to database schemas, APIs, and cloud environments.
+                        </p>
+                        <p class="about-text">
+                            Whether it's designing a complex Fintech portal with strict validation requirements, or an immersive health tracker that monitors real-time user metrics, my focus remains constant: **maximum performance, zero friction, and pixel-perfect design.**
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i data-lucide="layers"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Full-Stack Mastery</h4>
+                                    <p>Highly skilled in designing robust backends (Node, Express, relational databases) and connecting them to seamless frontends.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i data-lucide="smartphone"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Mobile Specialist</h4>
+                                    <p>Native-like performance across iOS and Android with React Native, emphasizing smooth animations and offline-first storage.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My Tech Arsenal</h2>
+                    <p class="section-subtitle">A curated collection of frameworks, databases, and technologies I use to build premium digital assets.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Mobile Development -->
+                    <div class="skills-card">
+                        <div class="skills-card-icon">
+                            <i data-lucide="smartphone"></i>
+                        </div>
+                        <h3>Mobile Development</h3>
+                        <p>Delivering native performance with cross-platform efficiency.</p>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">React Native</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">TypeScript / JS</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">iOS & Android SDKs</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">Expo Ecosystem</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Redux Toolkit / MobX</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">App Store Publishing</span> <span class="skill-level">Expert</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Frontend Engineering -->
+                    <div class="skills-card">
+                        <div class="skills-card-icon">
+                            <i data-lucide="monitor"></i>
+                        </div>
+                        <h3>Frontend Engineering</h3>
+                        <p>Creating highly responsive, clean, and animated web interfaces.</p>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">React.js / Next.js</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">HTML5 / CSS3</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Tailwind CSS / Sass</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Framer Motion / CSS3 Keyframes</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">State Management (Zustand)</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Web Performance Tuning</span> <span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend & Database -->
+                    <div class="skills-card">
+                        <div class="skills-card-icon">
+                            <i data-lucide="server"></i>
+                        </div>
+                        <h3>Backend & API</h3>
+                        <p>Designing secure, fast, and scalable server structures.</p>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Node.js / Express</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">PostgreSQL / MySQL</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">RESTful APIs / GraphQL</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">MongoDB / Redis</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">Auth0 / JWT authentication</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">WebSockets / Socket.io</span> <span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- DevOps & Tools -->
+                    <div class="skills-card">
+                        <div class="skills-card-icon">
+                            <i data-lucide="git-pull-request"></i>
+                        </div>
+                        <h3>DevOps & Systems</h3>
+                        <p>Deploying, automation, and maintaining zero-downtime platforms.</p>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Git / GitHub Workflow</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">AWS (S3, EC2, RDS)</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">Docker Containers</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Firebase / Supabase</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">CI/CD (GitHub Actions)</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">Vercel / Netlify / Heroku</span> <span class="skill-level">Expert</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Work</h2>
+                    <p class="section-subtitle">Explore a selection of real-world applications and platforms that I have brought to life.</p>
+                </div>
+                
+                <!-- Category Filter -->
+                <div class="projects-filter-container">
+                    <button class="btn-filter active" data-filter="all" id="filter-all">All Projects</button>
+                    <button class="btn-filter" data-filter="mobile" id="filter-mobile">Mobile Apps</button>
+                    <button class="btn-filter" data-filter="web" id="filter-web">Web Apps</button>
+                    <button class="btn-filter" data-filter="fintech" id="filter-fintech">FinTech & Data</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    
+                    <!-- Project 1: BizPay -->
+                    <div class="project-card" data-category="mobile fintech">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/bizpay.png" alt="BizPay FinTech Mobile App UI Mockup" class="project-image" loading="lazy">
+                            <div class="project-category-tag">FinTech / Mobile</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">BizPay</h3>
+                            <p class="project-desc">
+                                A high-end corporate expense management portal and mobile app. Enables corporate cards management, real-time receipt scanning, multi-tier approvals, and instant expense reporting.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">React Native</span>
+                                <span class="tech-badge">TypeScript</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://app.bizpay.co.in" target="_blank" rel="noopener" class="project-link" id="link-project-bizpay">
+                                    <span>Launch Platform</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: SPD Renovation -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/spd_renovation.png" alt="SPD Renovation Web Portal Showcase" class="project-image" loading="lazy">
+                            <div class="project-category-tag">Corporate Web / Architectural</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">SPD Renovation</h3>
+                            <p class="project-desc">
+                                A luxury web showcase designed for premium home improvement and structural contractors. Built to highlight high-resolution portfolios, estimate request forms, and visual project logs.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3 Custom Grid</span>
+                                <span class="tech-badge">Vanilla JS</span>
+                                <span class="tech-badge">AOS Library</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.spdrenovation.in" target="_blank" rel="noopener" class="project-link" id="link-project-spd">
+                                    <span>Visit Website</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: FitRanger -->
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/fitranger.png" alt="FitRanger Fitness App UI Mockup" class="project-image" loading="lazy">
+                            <div class="project-category-tag">Health & Fitness / App</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">FitRanger</h3>
+                            <p class="project-desc">
+                                A comprehensive health and workout tracking mobile app. Features GPS-enabled runner tracking, customized calorie targets, progress graphs, and a social network for active fitness enthusiasts.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">React Native Expo</span>
+                                <span class="tech-badge">Leaflet / Maps</span>
+                                <span class="tech-badge">SQLite</span>
+                                <span class="tech-badge">Firebase Auth</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.fitranger.com/about/" target="_blank" rel="noopener" class="project-link" id="link-project-fitranger">
+                                    <span>Learn More</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: E-Commerce Analytics -->
+                    <div class="project-card" data-category="web fintech">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/ecommerce_analytics.png" alt="E-Commerce Analytics dashboard mockup" class="project-image" loading="lazy">
+                            <div class="project-category-tag">Data Dashboard / Web</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">E-Commerce Market Pulse</h3>
+                            <p class="project-desc">
+                                A comprehensive market research and business intelligence dashboard. Built to parse market indicators, compile statistical trends, and visualize key sales variables across regional channels.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">React.js</span>
+                                <span class="tech-badge">Chart.js / SVG</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                                <span class="tech-badge">Statista API Integration</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.statista.com/markets/413/e-commerce/?srsltid=AfmBOopbvRPj10tPn3l2oNZWoOk8Cx9c-lgELADJtgkYMZmBybBMbKxR" target="_blank" rel="noopener" class="project-link" id="link-project-ecommerce">
+                                    <span>Market Statistics</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="timeline" class="timeline-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My Journey</h2>
+                    <p class="section-subtitle">Tracing my path through 7 years of full stack web and mobile development.</p>
+                </div>
+                
+                <div class="timeline-container">
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3>Lead Full-Stack Freelance Consultant</h3>
+                            <span class="company-badge">Remote / Global Clients</span>
+                            <p class="timeline-text">
+                                Architecting custom web portals and native applications. Designing secure API schemas, scaling cloud databases (Postgres, RDS), and developing pixel-perfect cross-platform applications in React Native (e.g., corporate financial applications like BizPay and health companions like FitRanger).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021 - 2023</span>
+                            <h3>Senior Mobile Application Architect</h3>
+                            <span class="company-badge">FinTech & Agency Scale</span>
+                            <p class="timeline-text">
+                                Oversaw mobile app deployments across Apple App Store and Google Play Store. Reconfigured React Native bundles to reduce startup load times by 35%. Mentored junior engineers in TypeScript type safety and implemented standardized CI/CD pipelines.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2019 - 2021</span>
+                            <h3>Full-Stack Software Engineer</h3>
+                            <span class="company-badge">Custom Web Integrations</span>
+                            <p class="timeline-text">
+                                Built web layouts and administration dashboards using React.js, Express, and SQL databases. Integrated complex external payment gateways, Stripe invoice engines, and high-performance charting interfaces.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2017 - 2019</span>
+                            <h3>Associate Application Developer</h3>
+                            <span class="company-badge">Digital Solutions Inc.</span>
+                            <p class="timeline-text">
+                                Kicked off development career writing clean semantic HTML5, CSS3 transitions, and vanilla Javascript engines. Contributed to company projects focusing on responsive design, grid frameworks, and localized customer platforms.
+                            </p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Create Together</h2>
+                    <p class="section-subtitle">Have an upcoming mobile app or web platform? Reach out to discuss how I can help you build it.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-card-info">
+                        <h3>Connect Info</h3>
+                        <p class="contact-info-text">
+                            I'm currently accepting selective freelance, contract, and consulting roles. Drop me a line, and let's bring your application to life.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:spddeveloper2000@gmail.com" class="detail-value">spddeveloper2000@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Remote / Freelance (Global)</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i data-lucide="globe"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Availability</span>
+                                    <span class="detail-value">40 hrs / week (Immediate Start)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-socials">
+                            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub Profile" class="social-link-btn">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn Profile" class="social-link-btn">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter Profile" class="social-link-btn">
+                                <i data-lucide="twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card-form">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row-two">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Project Consultation / Mobile App Idea" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Hi Dashrath, I'd like to discuss a custom React Native project..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary form-submit-btn" id="btn-submit-form">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                        
+                        <!-- Success Toast Dialog -->
+                        <div class="toast-success" id="toast-success">
+                            <div class="toast-content">
+                                <i data-lucide="check-circle" class="toast-icon"></i>
+                                <div>
+                                    <h4>Message Sent!</h4>
+                                    <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="logo">Dashrath<span>.</span></a>
+                <p>Building standard-setting web and mobile applications since 2017.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-right">
+                <p>&copy; 2026 Dashrath. All Rights Reserved.</p>
+                <p class="credit">Designed & Developed with Passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- JavaScript script files -->
+    <script src="js/main.js"></script>
+</body>
+</html>
